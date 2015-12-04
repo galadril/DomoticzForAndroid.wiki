@@ -10,8 +10,14 @@ https://www.transifex.com/domoticz-2/domoticz-for-android/
 
 
 ## Crowdin
-One of the advantages is that Crowdin can import strings at scheduled times so it saves some time for the developers at uploaden strings manually.
+One of the advantages is that Crowdin can import strings with the use of a CLI so it saves some time for the developers at uploaden strings manually.
 I've created a open source request at Crowdin so it will be free forever.
+https://crowdin.com/project/domoticz-for-android
+
+
+## PoEditor
+Has direct Github integration:
+https://poeditor.com/help/how_to_translate_a_language_file_from_a_github_project
 
 
 ## Suggestions
