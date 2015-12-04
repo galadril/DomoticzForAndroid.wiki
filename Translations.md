@@ -14,6 +14,8 @@ One of the advantages is that Crowdin can import strings with the use of a CLI s
 I've created a open source request at Crowdin so it will be free forever.
 https://crowdin.com/project/domoticz-for-android
 
+**Beware: this is just testing! Do not go wild and translate all strings because they may be deleted!**
+
 
 ## PoEditor
 Has direct Github integration:
