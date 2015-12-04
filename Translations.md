@@ -14,6 +14,9 @@ One of the advantages is that Crowdin can import strings with the use of a CLI s
 I've created a open source request at Crowdin so it will be free forever.
 https://crowdin.com/project/domoticz-for-android
 
+If you like to contribute:
+https://crowdin.com/project/domoticz-for-android/invite
+
 **Beware: this is just testing! Do not go wild and translate all strings because they may be deleted!**
 
 
